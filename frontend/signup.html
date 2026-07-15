@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>theSYBstudio — Sign Up</title>
+  <meta name="description" content="Create an account at theSYBstudio creative studio portal." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Login Stylesheet (Reused) -->
+  <link rel="stylesheet" href="css/login.css" />
+</head>
+<body>
+
+  <!-- ========== LOADER ========== -->
+  <div id="loginLoader">
+    <div class="loader-inner">
+      <div class="loader-logo">theSYB<span>studio</span></div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <div class="loader-text">Initializing Portal<span class="dots">...</span></div>
+    </div>
+  </div>
+
+  <!-- ========== SIGNUP CONTAINER ========== -->
+  <div class="login-container" id="loginContainer">
+
+    <!-- LEFT PANEL — Form -->
+    <div class="login-left">
+      <div class="login-form-wrapper">
+
+        <!-- Logo -->
+        <div class="login-logo">
+          <div class="logo-icon">
+            <i class="fas fa-plus"></i>
+          </div>
+        </div>
+
+        <!-- Heading -->
+        <h1 class="login-title">Join Us!</h1>
+        <p class="login-subtitle">Create your account to get started</p>
+
+        <!-- Form -->
+        <form id="signupForm" novalidate>
+          <div class="input-group">
+            <label for="signupName">Full Name</label>
+            <input type="text" id="signupName" name="name" placeholder="John Doe" required autocomplete="name" />
+          </div>
+
+          <div class="input-group">
+            <label for="signupEmail">Email Address</label>
+            <input type="email" id="signupEmail" name="email" placeholder="john@example.com" required autocomplete="email" />
+          </div>
+
+          <div class="input-group">
+            <label for="signupPassword">Password</label>
+            <input type="password" id="signupPassword" name="password" placeholder="••••••••" required autocomplete="new-password" />
+            <button type="button" class="password-toggle" id="passwordToggle" aria-label="Toggle password visibility">
+              <i class="fas fa-eye"></i>
+            </button>
+          </div>
+
+          <!-- Error Message -->
+          <div class="login-error" id="loginError">
+            <i class="fas fa-exclamation-circle"></i>
+            <span id="loginErrorText">Please fill in all fields correctly</span>
+          </div>
+
+          <button type="submit" class="btn-signin" id="signupBtn">
+            <span class="btn-text">Create Account</span>
+            <span class="btn-loader"><i class="fas fa-circle-notch fa-spin"></i></span>
+          </button>
+        </form>
+
+        <!-- Divider -->
+        <div class="login-divider">
+          <span>or continue</span>
+        </div>
+
+        <!-- Guest Button -->
+        <button class="btn-guest" id="guestBtn">
+          <i class="fas fa-arrow-right"></i>
+          Continue as Guest
+        </button>
+
+        <!-- Footer -->
+        <p class="login-footer">
+          Already have an account? <a href="/login" class="signup-link">Sign In</a>
+        </p>
+
+      </div>
+    </div>
+
+    <!-- RIGHT PANEL — 3D Visual -->
+    <div class="login-right">
+      <div class="login-3d-canvas" id="login3DCanvas"></div>
+      <div class="login-right-content">
+        <h2 class="right-title">Begin Your<br/>Journey</h2>
+        <p class="right-subtitle">Join the studio where design meets innovation.<br/>Crafting the future together.</p>
+        <div class="right-dots">
+          <span class="dot"></span>
+          <span class="dot active"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+      <div class="hex-pattern"></div>
+    </div>
+
+  </div>
+
+  <!-- Three.js -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" crossorigin="anonymous"></script>
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin="anonymous"></script>
+  <!-- Signup Script -->
+  <script type="module" src="js/signup.js"></script>
+
+</body>
+</html>

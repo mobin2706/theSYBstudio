@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>theSYBstudio — Login</title>
+  <meta name="description" content="Sign in to theSYBstudio creative studio portal." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Login Stylesheet -->
+  <link rel="stylesheet" href="css/login.css" />
+</head>
+<body>
+
+  <!-- ========== LOADER ========== -->
+  <div id="loginLoader">
+    <div class="loader-inner">
+      <div class="loader-logo">theSYB<span>studio</span></div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <div class="loader-text">Loading Experience<span class="dots">...</span></div>
+    </div>
+  </div>
+
+  <!-- ========== LOGIN CONTAINER ========== -->
+  <div class="login-container" id="loginContainer">
+
+    <!-- LEFT PANEL — Form -->
+    <div class="login-left">
+      <div class="login-form-wrapper">
+
+        <!-- Logo -->
+        <div class="login-logo">
+          <div class="logo-icon">
+            <i class="fas fa-cube"></i>
+          </div>
+        </div>
+
+        <!-- Heading -->
+        <h1 class="login-title">Welcome Back!</h1>
+        <p class="login-subtitle">Please enter your login details below</p>
+
+        <!-- Form -->
+        <form id="loginForm" novalidate>
+          <div class="input-group">
+            <label for="loginEmail">Email</label>
+            <input type="email" id="loginEmail" name="email" placeholder="admin@sybstudio.com" required autocomplete="email" />
+          </div>
+
+          <div class="input-group">
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" name="password" placeholder="••••••••" required autocomplete="current-password" />
+            <button type="button" class="password-toggle" id="passwordToggle" aria-label="Toggle password visibility">
+              <i class="fas fa-eye"></i>
+            </button>
+          </div>
+
+          <div class="form-extras">
+            <label class="remember-me">
+              <input type="checkbox" id="rememberMe" />
+              <span class="checkmark"></span>
+              Remember me
+            </label>
+            <a href="#" class="forgot-link">Forget password?</a>
+          </div>
+
+          <!-- Error Message -->
+          <div class="login-error" id="loginError">
+            <i class="fas fa-exclamation-circle"></i>
+            <span id="loginErrorText">Invalid email or password</span>
+          </div>
+
+          <button type="submit" class="btn-signin" id="signinBtn">
+            <span class="btn-text">Sign in</span>
+            <span class="btn-loader"><i class="fas fa-circle-notch fa-spin"></i></span>
+          </button>
+        </form>
+
+        <!-- Divider -->
+        <div class="login-divider">
+          <span>or continue</span>
+        </div>
+
+        <!-- Guest Button -->
+        <button class="btn-guest" id="guestBtn">
+          <i class="fas fa-arrow-right"></i>
+          Continue as Guest
+        </button>
+
+        <!-- Footer -->
+        <p class="login-footer">
+          Don't have an account? <a href="/signup" class="signup-link">Sign Up</a>
+        </p>
+
+      </div>
+    </div>
+
+    <!-- RIGHT PANEL — 3D Visual -->
+    <div class="login-right">
+      <div class="login-3d-canvas" id="login3DCanvas"></div>
+      <div class="login-right-content">
+        <h2 class="right-title">Crafting Digital<br/>Experiences</h2>
+        <p class="right-subtitle">Where creativity meets technology.<br/>theSYBstudio — Design, Development & Direction.</p>
+        <div class="right-dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+      <!-- Geometric Pattern Overlay -->
+      <div class="hex-pattern"></div>
+    </div>
+
+  </div>
+
+  <!-- Three.js -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" crossorigin="anonymous"></script>
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin="anonymous"></script>
+  <!-- Login Script -->
+  <script type="module" src="js/login.js"></script>
+
+</body>
+</html>

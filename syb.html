@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>theSYBstudio — Creative Studio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="syb.css" />
+</head>
+<body>
+
+  <!-- ========== LOADER ========== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">theSYB<span>studio</span></div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <div class="loader-text">Loading Experience<span class="dots">...</span></div>
+    </div>
+  </div>
+
+  <!-- ========== CURSOR ========== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ========== NAV ========== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" data-nav>the<span>SYB</span>studio</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-nav>Home</a></li>
+        <li><a href="#about" class="nav-link" data-nav>About</a></li>
+        <li><a href="#services" class="nav-link" data-nav>Services</a></li>
+        <li><a href="#portfolio" class="nav-link" data-nav>Portfolio</a></li>
+        <li><a href="#testimonials" class="nav-link" data-nav>Testimonials</a></li>
+        <li><a href="#contact" class="nav-link" data-nav>Contact</a></li>
+      </ul>
+      <button class="nav-cta" data-nav href="#contact" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">Let's Talk</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== MOBILE MENU ========== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose"><i class="fa fa-times"></i></button>
+    <ul>
+      <li><a href="#home" class="mobile-link">Home</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#portfolio" class="mobile-link">Portfolio</a></li>
+      <li><a href="#testimonials" class="mobile-link">Testimonials</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+    <div class="mobile-socials">
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-dribbble"></i></a>
+      <a href="#"><i class="fab fa-behance"></i></a>
+    </div>
+  </div>
+
+  <!-- ========== HOME ========== -->
+  <section id="home" class="section hero-section">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow glow-1"></div>
+    <div class="hero-glow glow-2"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">Creative Studio · Est. 2024</div>
+      <h1 class="hero-title reveal-up delay-1">
+        We craft<br/>
+        <span class="gradient-text">digital stories</span><br/>
+        that <em>resonate.</em>
+      </h1>
+      <p class="hero-sub reveal-up delay-2">
+        Design, Development & Direction — built for brands<br class="break-desktop"/>
+        that refuse to blend in.
+      </p>
+      <div class="hero-actions reveal-up delay-3">
+        <button class="btn-primary" onclick="document.querySelector('#portfolio').scrollIntoView({behavior:'smooth'})">
+          View Our Work <i class="fas fa-arrow-right"></i>
+        </button>
+        <button class="btn-ghost" onclick="document.querySelector('#about').scrollIntoView({behavior:'smooth'})">
+          Our Story
+        </button>
+      </div>
+      <div class="hero-stats reveal-up delay-4">
+        <div class="stat"><span class="stat-num" data-count="120">0</span><span>+</span><div class="stat-label">Projects Done</div></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-count="48">0</span><span>+</span><div class="stat-label">Happy Clients</div></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-count="6">0</span><span></span><div class="stat-label">Years Active</div></div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+
+    <!-- Floating shapes -->
+    <div class="hero-shape shape-1"></div>
+    <div class="hero-shape shape-2"></div>
+    <div class="hero-shape shape-3"></div>
+  </section>
+
+  <!-- ========== MARQUEE ========== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Brand Identity</span><span class="dot">✦</span>
+      <span>UI/UX Design</span><span class="dot">✦</span>
+      <span>Web Development</span><span class="dot">✦</span>
+      <span>Motion Graphics</span><span class="dot">✦</span>
+      <span>Photography</span><span class="dot">✦</span>
+      <span>Video Editing</span><span class="dot">✦</span>
+      <span>Brand Identity</span><span class="dot">✦</span>
+      <span>UI/UX Design</span><span class="dot">✦</span>
+      <span>Web Development</span><span class="dot">✦</span>
+      <span>Motion Graphics</span><span class="dot">✦</span>
+      <span>Photography</span><span class="dot">✦</span>
+      <span>Video Editing</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal-left">
+          <div class="about-img-frame">
+            <div class="about-img-inner">
+              <div class="about-img-placeholder">
+                <div class="img-pattern"></div>
+                <div class="about-img-label">theSYBstudio</div>
+              </div>
+            </div>
+            <div class="about-img-accent"></div>
+            <div class="about-badge-float">
+              <i class="fas fa-star"></i>
+              <span>Premium Creative Studio</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text reveal-right">
+          <div class="section-tag">About Us</div>
+          <h2 class="section-title">We turn <span class="gradient-text">ideas</span> into<br/>iconic experiences.</h2>
+          <p class="about-desc">
+            theSYBstudio is a boundary-pushing creative collective founded on the belief that great design is the intersection of art, technology, and human connection. We partner with startups, agencies, and enterprises to build digital products that leave a mark.
+          </p>
+          <p class="about-desc">
+            From brand identity systems and immersive websites to cinematic video production — we handle every pixel with intention and every frame with purpose.
+          </p>
+          <div class="about-values">
+            <div class="value-item">
+              <i class="fas fa-bolt"></i>
+              <div>
+                <strong>Bold by Design</strong>
+                <span>We don't do average. Every project is a chance to redefine the standard.</span>
+              </div>
+            </div>
+            <div class="value-item">
+              <i class="fas fa-heart"></i>
+              <div>
+                <strong>Human-First</strong>
+                <span>Beautiful design means nothing if it doesn't connect with people.</span>
+              </div>
+            </div>
+            <div class="value-item">
+              <i class="fas fa-infinity"></i>
+              <div>
+                <strong>Always Iterating</strong>
+                <span>Good enough isn't in our vocabulary. We refine until it's extraordinary.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Team -->
+      <div class="team-section">
+        <div class="section-tag center reveal-up">The Team</div>
+        <h2 class="section-title center reveal-up delay-1">Creative minds behind<br/><span class="gradient-text">every masterpiece</span></h2>
+        <div class="team-grid">
+          <div class="team-card reveal-up delay-1">
+            <div class="team-avatar" style="--hue:260">S</div>
+            <h3>Syed Yasir</h3>
+            <p>Founder & Creative Director</p>
+            <div class="team-socials">
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+          <div class="team-card reveal-up delay-2">
+            <div class="team-avatar" style="--hue:320">B</div>
+            <h3>Bilal Rashid</h3>
+            <p>Lead UI/UX Designer</p>
+            <div class="team-socials">
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fab fa-dribbble"></i></a>
+              <a href="#"><i class="fab fa-behance"></i></a>
+            </div>
+          </div>
+          <div class="team-card reveal-up delay-3">
+            <div class="team-avatar" style="--hue:190">Z</div>
+            <h3>Zara Khan</h3>
+            <p>Full-Stack Developer</p>
+            <div class="team-socials">
+              <a href="#"><i class="fab fa-github"></i></a>
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          <div class="team-card reveal-up delay-4">
+            <div class="team-avatar" style="--hue:40">A</div>
+            <h3>Amir Siddiqui</h3>
+            <p>Motion & Video Director</p>
+            <div class="team-socials">
+              <a href="#"><i class="fab fa-youtube"></i></a>
+              <a href="#"><i class="fab fa-vimeo"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section id="services" class="section services-section">
+    <div class="services-bg"></div>
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-tag center">What We Do</div>
+        <h2 class="section-title center">Services built for<br/><span class="gradient-text">ambitious brands</span></h2>
+        <p class="section-sub center">From concept to launch — we cover every dimension of creative production.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card reveal-up delay-1">
+          <div class="service-icon"><i class="fas fa-pen-nib"></i></div>
+          <div class="service-num">01</div>
+          <h3>Brand Identity</h3>
+          <p>Logos, color systems, typography, and brand guidelines that make your identity unmistakable and lasting.</p>
+          <ul class="service-list">
+            <li>Logo Design</li>
+            <li>Brand Guidelines</li>
+            <li>Visual Identity Systems</li>
+            <li>Print & Packaging</li>
+          </ul>
+          <a href="#contact" class="service-link">Start a Project <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card reveal-up delay-2">
+          <div class="service-icon"><i class="fas fa-layer-group"></i></div>
+          <div class="service-num">02</div>
+          <h3>UI/UX Design</h3>
+          <p>Stunning interfaces and user journeys that balance aesthetics with function — designed to convert and delight.</p>
+          <ul class="service-list">
+            <li>Product Design</li>
+            <li>Wireframing & Prototyping</li>
+            <li>Design Systems</li>
+            <li>Usability Testing</li>
+          </ul>
+          <a href="#contact" class="service-link">Start a Project <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card reveal-up delay-3">
+          <div class="service-icon"><i class="fas fa-code"></i></div>
+          <div class="service-num">03</div>
+          <h3>Web Development</h3>
+          <p>Performance-obsessed websites and web applications built on modern stacks that scale with your ambition.</p>
+          <ul class="service-list">
+            <li>Custom Websites</li>
+            <li>React / Next.js Apps</li>
+            <li>E-Commerce</li>
+            <li>CMS Integration</li>
+          </ul>
+          <a href="#contact" class="service-link">Start a Project <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card reveal-up delay-1">
+          <div class="service-icon"><i class="fas fa-film"></i></div>
+          <div class="service-num">04</div>
+          <h3>Video Production</h3>
+          <p>Brand films, reels, ads, and motion content that tell your story with cinematic quality and emotional impact.</p>
+          <ul class="service-list">
+            <li>Brand Films</li>
+            <li>Social Media Reels</li>
+            <li>Commercial Ads</li>
+            <li>Post Production</li>
+          </ul>
+          <a href="#contact" class="service-link">Start a Project <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card reveal-up delay-2">
+          <div class="service-icon"><i class="fas fa-camera"></i></div>
+          <div class="service-num">05</div>
+          <h3>Photography</h3>
+          <p>Editorial, product, and lifestyle photography that transforms your brand's visual language.</p>
+          <ul class="service-list">
+            <li>Product Photography</li>
+            <li>Editorial Shoots</li>
+            <li>Event Coverage</li>
+            <li>Photo Retouching</li>
+          </ul>
+          <a href="#contact" class="service-link">Start a Project <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card reveal-up delay-3">
+          <div class="service-icon"><i class="fas fa-rocket"></i></div>
+          <div class="service-num">06</div>
+          <h3>Digital Marketing</h3>
+          <p>Strategy-led campaigns across social, search, and content that build audiences and drive real results.</p>
+          <ul class="service-list">
+            <li>Social Media Strategy</li>
+            <li>SEO & Content</li>
+            <li>Paid Advertising</li>
+            <li>Analytics & Reporting</li>
+          </ul>
+          <a href="#contact" class="service-link">Start a Project <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO ========== -->
+  <section id="portfolio" class="section portfolio-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-tag center">Our Work</div>
+        <h2 class="section-title center">Selected <span class="gradient-text">projects</span></h2>
+      </div>
+
+      <div class="portfolio-filters reveal-up delay-1">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="brand">Branding</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="video">Video</button>
+        <button class="filter-btn" data-filter="photo">Photo</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid">
+        <!-- Dynamically populated by JS from backend API -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section id="testimonials" class="section testimonials-section">
+    <div class="testimonials-bg"></div>
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-tag center">Client Love</div>
+        <h2 class="section-title center">Words from those who<br/><span class="gradient-text">trusted us</span></h2>
+      </div>
+
+      <div class="testimonials-slider reveal-up delay-1">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <!-- Dynamically populated by JS from backend API -->
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevBtn"><i class="fas fa-arrow-left"></i></button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn"><i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-tag center">Get In Touch</div>
+        <h2 class="section-title center">Ready to build something<br/><span class="gradient-text">remarkable?</span></h2>
+        <p class="section-sub center">Drop us a message and let's start the conversation.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <h3>Let's connect</h3>
+          <p>We'd love to hear about your project. Reach out through any channel below — we respond within 24 hours.</p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <strong>Email Us</strong>
+                <span>hello@thesybstudio.com</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <strong>Call Us</strong>
+                <span>+92 300 000 0000</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <strong>Studio Location</strong>
+                <span>Ludhiana, Punjab, IN</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="#" class="csocial"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="csocial"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="csocial"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="csocial"><i class="fab fa-dribbble"></i></a>
+            <a href="#" class="csocial"><i class="fab fa-behance"></i></a>
+          </div>
+
+          <!-- Map placeholder -->
+          <div class="map-placeholder">
+            <div class="map-inner">
+              <i class="fas fa-map-marked-alt"></i>
+              <span>Ludhiana, Punjab</span>
+              <small>Google Maps Integration</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal-right">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required />
+                <span class="form-error" id="nameErr">Please enter your name</span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="john@email.com" required />
+                <span class="form-error" id="emailErr">Please enter a valid email</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Inquiry" />
+            </div>
+            <div class="form-group">
+              <label for="service">Service Interested In</label>
+              <select id="service" name="service">
+                <option value="">Select a service...</option>
+                <option>Brand Identity</option>
+                <option>UI/UX Design</option>
+                <option>Web Development</option>
+                <option>Video Production</option>
+                <option>Photography</option>
+                <option>Digital Marketing</option>
+                <option>Multiple Services</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+              <span class="form-error" id="msgErr">Please write a message</span>
+            </div>
+            <button type="submit" class="btn-primary btn-full" id="submitBtn">
+              <span class="btn-text">Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Message sent! We'll be in touch within 24 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">the<span>SYB</span>studio</a>
+          <p>A creative studio for brands that dare to be different. Design. Development. Direction.</p>
+          <div class="footer-socials">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-dribbble"></i></a>
+            <a href="#"><i class="fab fa-behance"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Studio</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#about">Our Team</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Brand Identity</a></li>
+            <li><a href="#services">UI/UX Design</a></li>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">Video Production</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:hello@thesybstudio.com">hello@thesybstudio.com</a></li>
+            <li><a href="tel:+923000000000">+92 300 000 0000</a></li>
+            <li><span>Ludhiana, Punjab, IN</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© 2024 theSYBstudio. All rights reserved.</span>
+        <span>Crafted with <i class="fas fa-heart" style="color:#ec4899"></i> and obsessive attention to detail.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="syb.js"></script>
+</body>
+</html>
