@@ -1345,9 +1345,7 @@ input, textarea, select { font-family: var(--font-body); }
 /* Hide cursor trail + ripples on touch devices */
 @media (pointer: coarse) {
   .cursor-trail-container,
-  .cursor-ripple,
-  .hero-canvas,
-  .bg-canvas {
+  .cursor-ripple {
     display: none;
   }
 }
