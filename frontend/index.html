@@ -618,5 +618,17 @@
   <!-- Main App -->
   <script type="module" src="js/syb.js"></script>
 
+  <script>
+    // Safety Fallback: Force dismiss loading screen after 4.5s in case of script load/runtime failures
+    setTimeout(function() {
+      var loader = document.getElementById('loader');
+      if (loader && !loader.classList.contains('hidden')) {
+        console.warn('✦ Loader force-dismissed by safety fallback script.');
+        loader.classList.add('hidden');
+        document.body.classList.remove('loading');
+      }
+    }, 4500);
+  </script>
+
 </body>
 </html>

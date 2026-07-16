@@ -45,16 +45,20 @@ const fragmentShader = `
   }
 `;
 
-const serviceColors = [
-  new THREE.Color(0x7c3aed), // Brand Identity — purple
-  new THREE.Color(0xec4899), // UI/UX — pink
-  new THREE.Color(0x22d3ee), // Web Dev — cyan
-  new THREE.Color(0xf59e0b), // Video — gold
-  new THREE.Color(0x10b981), // Photography — emerald
-  new THREE.Color(0x6366f1), // Marketing — indigo
-];
+let serviceColors = [];
 
 export function initServices3D(caps) {
+  if (typeof THREE === 'undefined') return;
+
+  serviceColors = [
+    new THREE.Color(0x7c3aed), // Brand Identity — purple
+    new THREE.Color(0xec4899), // UI/UX — pink
+    new THREE.Color(0x22d3ee), // Web Dev — cyan
+    new THREE.Color(0xf59e0b), // Video — gold
+    new THREE.Color(0x10b981), // Photography — emerald
+    new THREE.Color(0x6366f1), // Marketing — indigo
+  ];
+
   const cards = document.querySelectorAll('.service-card');
   if (!cards.length) return;
 
